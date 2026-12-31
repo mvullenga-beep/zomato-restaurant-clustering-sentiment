@@ -4,7 +4,7 @@ Unsupervised machine learning + NLP project on **100 Hyderabad restaurants** and
 
 **Goal:** help customers find the right restaurant and help Zomato see which kinds of restaurants it has and where it is lagging, by (1) clustering restaurants into segments and (2) analysing the sentiment of customer reviews.
 
-> Author: [your name] | Video walkthrough: [paste your video link here]
+> Author: Vullenga Manik
 
 ---
 
